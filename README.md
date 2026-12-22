@@ -2,6 +2,16 @@
   <img src="docs/images/rylween-logo.png" width="720" alt="Adventurers of Rylween">
 </h1>
 
+<p align="center">
+  <a href="https://github.com/lagergren/rylween/releases/latest"><img src="https://img.shields.io/github/v/release/lagergren/rylween" alt="Latest release"></a>
+  <a href="https://github.com/lagergren/rylween/releases"><img src="https://img.shields.io/github/downloads/lagergren/rylween/total" alt="Downloads"></a>
+  <a href="https://github.com/lagergren/rylween/pkgs/container/rylween"><img src="https://img.shields.io/badge/image-ghcr.io-2496ED?logo=docker&logoColor=white" alt="Container image on ghcr.io"></a>
+  <a href="https://github.com/lagergren/rylween/actions/workflows/ci.yml"><img src="https://github.com/lagergren/rylween/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="gradle/libs.versions.toml"><img src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Flagergren%2Frylween%2Fmain%2Fgradle%2Flibs.versions.toml&query=%24.versions.kotlin&label=kotlin&color=7F52FF&logo=kotlin&logoColor=white" alt="Kotlin version"></a>
+  <a href="gradle/libs.versions.toml"><img src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Flagergren%2Frylween%2Fmain%2Fgradle%2Flibs.versions.toml&query=%24.versions.jdk&label=jdk&color=ED8B00&logo=openjdk&logoColor=white" alt="JDK version"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License: Apache 2.0"></a>
+</p>
+
 Kotlin port and runtime workspace for Adventurers of Rylween, a MUD
 style game for BBSes that I wrote in 1992-1993. The same game plays in two
 ways: as the original ANSI version in a terminal, and as a repainted bitmap
